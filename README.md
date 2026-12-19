@@ -1,42 +1,44 @@
-# Screen Recorder DTL — экран компьютера как IP-камера
+**English** | [Русский](README.ru.md) | [Қазақша](README.kk.md)
 
-Камера над кассой или за спиной оператора плохо видит, что происходит на мониторе. **Screen Recorder DTL** решает это иначе: компьютер становится обычной IP-камерой, и изображение экрана пишется на видеорегистратор вместе с остальными камерами.
+# Screen Recorder DTL — your computer screen as an IP camera
 
-**Бесплатно, для любого числа компьютеров, в том числе в организациях.**
+A camera above the cash register or behind an operator can't clearly see what's on the monitor. **Screen Recorder DTL** solves this differently: the computer becomes a regular IP camera, and the screen image is recorded on the NVR together with all your other cameras.
 
-## Скачать
+**Free, for any number of computers, including use in organizations.**
 
-Последняя версия — в разделе [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases).
+## Download
 
-Официальный сайт: https://dtl.kz/screenrecorderdtl.html
+Get the latest version from [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases).
 
-## Возможности
+Official website: https://dtl.kz/screenrecorderdtl.html
 
-- **Подключается как обычная камера.** Работает по ONVIF: регистратор Hikvision, HiWatch и другие находят компьютер в поиске камер. Если регистратор не поддерживает ONVIF, камеру можно добавить по RTSP.
-- **До двух мониторов.** Каждый монитор — отдельная камера на регистраторе.
-- **Работает сама.** Программа запускается вместе с Windows как служба, даже если в систему никто не вошёл.
-- **Доступ по логину и паролю.**
-- **Дата, время и имя ПК** прямо на изображении, виден указатель мыши.
-- **Запись по движению.** Регистратор получает событие, когда на экране что-то меняется.
-- **Закраска областей.** Можно скрыть части экрана, которые не должны попадать в запись, например личные данные.
-- **Заглушка при блокировке.** Пока компьютер заблокирован, на регистраторе надпись «Экран заблокирован» и имя ПК.
-- **Звук** компьютера или микрофона, по желанию.
-- **Экономит место на регистраторе.** Пока картинка неподвижна, монитор 2560×1440 занимает около 3 ГБ в сутки. Есть второй, лёгкий поток для просмотра сеткой.
-- **Не нагружает компьютер.** Кодирует видео видеокартой, а если её нет — процессором.
-- **Значок у часов** показывает состояние и предупреждает, если пропала картинка или регистратор перестал забирать видео.
-- **Простая установка.** Один установщик, ничего дополнительно ставить не нужно. Настройки в окне на русском, казахском и английском.
+## Features
 
-## Системные требования
+- **Connects like a regular camera.** Works over ONVIF: Hikvision, HiWatch and other NVRs find the computer when searching for cameras. If your NVR doesn't support ONVIF, add the camera via RTSP.
+- **Up to two monitors.** Each monitor appears as a separate camera on the NVR.
+- **Runs on its own.** Starts with Windows as a service, even when no one is logged in.
+- **Username and password access.**
+- **Date, time and PC name** overlaid on the image; the mouse pointer is visible.
+- **Motion recording.** The NVR receives an event whenever something changes on the screen.
+- **Privacy masking.** Hide areas of the screen that shouldn't be recorded, such as personal data.
+- **Lock screen placeholder.** While the computer is locked, the NVR shows a "screen locked" notice and the PC name.
+- **Audio** from the computer or a microphone, optional.
+- **Saves NVR storage.** While the picture is static, a 2560×1440 monitor takes about 3 GB per day. A second, lightweight stream is available for grid view.
+- **Light on the computer.** Encodes video on the graphics card, or on the CPU if there isn't one.
+- **Tray icon** shows the status and warns you if the picture is lost or the NVR stops pulling video.
+- **Easy installation.** One installer, nothing else to install. Settings window in Russian, Kazakh and English.
 
-| | Минимальные | Рекомендуемые |
+## System requirements
+
+| | Minimum | Recommended |
 |---|---|---|
-| Операционная система | Windows 10 (версия 1607 или новее), 64-бит | Windows 10 22H2 или Windows 11, 64-бит |
-| Процессор | 2 ядра | 4 ядра |
-| Оперативная память | 4 ГБ | 8 ГБ |
-| Видеокарта | Любая, в том числе встроенная, с установленным драйвером | С аппаратным кодированием H.264 (Intel HD Graphics 4-го поколения и новее, NVIDIA GeForce GTX 600 и новее, AMD Radeon HD 7000 и новее) |
-| Место на диске | 400 МБ | 400 МБ |
-| Сеть | 100 Мбит/с до видеорегистратора | 100 Мбит/с до видеорегистратора |
-| Видеорегистратор | С поддержкой ONVIF или RTSP | Hikvision или HiWatch с поддержкой ONVIF |
+| Operating system | Windows 10 (version 1607 or later), 64-bit | Windows 10 22H2 or Windows 11, 64-bit |
+| CPU | 2 cores | 4 cores |
+| RAM | 4 GB | 8 GB |
+| Graphics | Any, including integrated, with a driver installed | With H.264 hardware encoding (Intel HD Graphics 4th gen or newer, NVIDIA GeForce GTX 600 or newer, AMD Radeon HD 7000 or newer) |
+| Disk space | 400 MB | 400 MB |
+| Network | 100 Mbps to the NVR | 100 Mbps to the NVR |
+| NVR | With ONVIF or RTSP support | Hikvision or HiWatch with ONVIF support |
 
 ---
 
