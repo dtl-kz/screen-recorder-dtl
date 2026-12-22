@@ -14,7 +14,7 @@
 
 ## Жүктеп алу
 
-**[⬇ ScreenRecorderDTL-0.6.0.msi](https://github.com/dtl-kz/screen-recorder-dtl/releases/download/v0.6.0/ScreenRecorderDTL-0.6.0.msi)** (110 МБ, Windows 10/11, 64-бит)
+**[⬇ ScreenRecorderDTL-0.6.1.msi](https://github.com/dtl-kz/screen-recorder-dtl/releases/download/v0.6.1/ScreenRecorderDTL-0.6.1.msi)** (110 МБ, Windows 10/11, 64-бит)
 
 Соңғы нұсқа — [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases) бөлімінде.
 
