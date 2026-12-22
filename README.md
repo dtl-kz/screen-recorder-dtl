@@ -29,7 +29,7 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 - **Date, time and PC name** overlaid on the image; the mouse pointer is visible.
 - **Motion recording.** The NVR receives an event whenever something changes on the screen.
 - **Privacy masking.** Hide areas of the screen that shouldn't be recorded, such as personal data.
-- **Lock screen placeholder.** While the computer is locked, the NVR shows a "screen locked" notice and the PC name.
+- **Screen lock.** Recording is not interrupted when the computer is locked and someone signs in to Windows again. Optionally, a "Screen locked" caption and the PC name are shown instead of the lock screen.
 - **Audio** from the computer or a microphone, optional.
 - **Saves NVR storage.** While the picture is static, a 2560×1440 monitor takes about 3 GB per day. A second, lightweight stream is available for grid view.
 - **Light on the computer.** Encodes video on the graphics card, or on the CPU if there isn't one.
@@ -57,6 +57,42 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 
 ![About window](screenshots/about-en.png)
 
+## Installation
+
+1. Download `ScreenRecorderDTL-<version>.msi` from [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases/latest).
+2. Run it as administrator and follow the installer steps.
+3. An icon appears next to the clock. Double-click it to open the Status window with the addresses for the NVR.
+4. A random password for the NVR is created on installation. To see or change it, open Settings from the icon menu and tick "show".
+
+Install a new version over the old one: your settings are kept.
+
+**On many computers** — silently, as administrator. Save the settings file in the Settings window with the "Transfer settings" button.
+
+```
+start /wait msiexec /i ScreenRecorderDTL-<version>.msi /qn
+"C:\Program Files\ScreenRecorderDTL\ScreenRecorderDTL.exe" import ScreenRecorderDTL-settings.json
+```
+
+## Adding it to an NVR
+
+**Via ONVIF.** On the NVR: Camera → Add, protocol ONVIF, the computer's IP address, port 8080, the user name and password from the program's settings. Second monitor — same address and port, Channel No. 2.
+
+**Via RTSP**, if the NVR does not connect over ONVIF (the menu may call it "RTSP", "Custom Protocol", "Generic" or "User-defined"):
+
+```
+rtsp://PC-IP-address:8554/screen1        first monitor
+rtsp://PC-IP-address:8554/screen2        second monitor
+rtsp://PC-IP-address:8554/screen1_sub    reduced stream
+```
+
+Same user name and password. Motion events and snapshots do not work over RTSP. Ready-made addresses are in the Status window.
+
+## License
+
+The program is free for any number of computers, including in organizations. It may be redistributed only free of charge and unmodified. The full text is in the license file installed with the program (Start → "Screen Recorder DTL — licenses").
+
+**Important:** whoever installs the program is responsible for complying with personal data laws and employees' rights. Employees must be told in advance that their screen is being recorded.
+
 ## System requirements
 
 | | Minimum | Recommended |
@@ -68,6 +104,14 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 | Disk space | 400 MB | 400 MB |
 | Network | 100 Mbps to the NVR | 100 Mbps to the NVR |
 | NVR | With ONVIF or RTSP support | Hikvision or HiWatch with ONVIF support |
+
+## Third-party components
+
+The program includes [FFmpeg](https://ffmpeg.org) (LGPL-3.0-or-later, [BtbN FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds), win64-lgpl variant, unmodified), [OpenH264](https://github.com/cisco/openh264) (BSD 2-Clause), [MediaMTX](https://github.com/bluenviron/mediamtx) (MIT) and [.NET 10](https://github.com/dotnet/runtime) (MIT). License texts are in the program's `licenses` folder. We will provide the complete source code of the included FFmpeg build free of charge on request for three years from the date you received the program.
+
+## Contact
+
+Suggestions and feedback: optdtlcam@gmail.com · [dtl.kz](https://dtl.kz) · Astana, Kazakhstan
 
 ---
 
