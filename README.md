@@ -29,7 +29,7 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 - **Date, time and PC name** overlaid on the image; the mouse pointer is visible.
 - **Motion recording.** The NVR receives an event whenever something changes on the screen.
 - **Privacy masking.** Hide areas of the screen that shouldn't be recorded, such as personal data.
-- **Screen lock.** Recording is not interrupted when the computer is locked and someone signs in to Windows again. Optionally, a "Screen locked" caption and the PC name are shown instead of the lock screen.
+- **Screen lock.** Recording is not interrupted when the computer is locked and someone signs in to Windows again. A black "STREAM IS OFFLINE" frame may appear for 1–3 seconds at that moment. Optionally, a "Screen locked" caption and the PC name are shown instead of the lock screen.
 - **Audio** from the computer or a microphone, optional.
 - **Saves NVR storage.** While the picture is static, a 2560×1440 monitor takes about 3 GB per day. A second, lightweight stream is available for grid view.
 - **Light on the computer.** Encodes video on the graphics card, or on the CPU if there isn't one.
