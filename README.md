@@ -6,6 +6,12 @@ A camera above the cash register or behind an operator can't clearly see what's 
 
 **Free, for any number of computers, including use in organizations.**
 
+**What it's for:** cash registers (was the receipt issued, voids, discounts), operators and call centers, warehouse and shipping, resolving disputes with customers.
+
+**Why it's more convenient than other methods:** the screen and cameras are in one archive on one timeline, with no cloud or subscriptions and nothing extra to buy.
+
+**Warning:** employees must be notified in advance that their screens are being recorded.
+
 ## Download
 
 Get the latest version from [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases).
