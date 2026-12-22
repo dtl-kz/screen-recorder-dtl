@@ -27,6 +27,9 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 - **Light on the computer.** Encodes video on the graphics card, or on the CPU if there isn't one.
 - **Tray icon** shows the status and warns you if the picture is lost or the NVR stops pulling video.
 - **Easy installation.** One installer, nothing else to install. Settings window in Russian, Kazakh and English.
+- **Settings transfer.** Copy the settings to other computers with a single file, including during silent installation.
+- **Random password on first install.** Each new installation gets its own password instead of one shared by everyone.
+- **Manual updates only.** Check for updates from the tray icon menu; the program does not access the internet on its own.
 
 ## System requirements
 
