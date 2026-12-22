@@ -14,6 +14,8 @@ A camera above the cash register or behind an operator can't clearly see what's 
 
 ## Download
 
+**[⬇ ScreenRecorderDTL-0.6.0.msi](https://github.com/dtl-kz/screen-recorder-dtl/releases/download/v0.6.0/ScreenRecorderDTL-0.6.0.msi)** (110 MB, Windows 10/11, 64-bit)
+
 Get the latest version from [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases).
 
 Official website: https://dtl.kz/screenrecorderdtl.html
