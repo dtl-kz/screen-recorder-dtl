@@ -37,6 +37,24 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 - **Random password on first install.** Each new installation gets its own password instead of one shared by everyone.
 - **Manual updates only.** Check for updates from the tray icon menu; the program does not access the internet on its own.
 
+## Screenshots
+
+**Settings**
+
+![Settings window](screenshots/settings-en.png)
+
+**Status**
+
+![Status window](screenshots/status-en.png)
+
+**Help**
+
+![Help window](screenshots/help-en.png)
+
+**About**
+
+![About window](screenshots/about-en.png)
+
 ## System requirements
 
 | | Minimum | Recommended |
