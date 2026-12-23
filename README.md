@@ -14,7 +14,7 @@ A camera above the cash register or behind an operator can't clearly see what's 
 
 ## Download
 
-**[⬇ ScreenRecorderDTL-0.6.1.msi](https://github.com/dtl-kz/screen-recorder-dtl/releases/download/v0.6.1/ScreenRecorderDTL-0.6.1.msi)** (110 MB, Windows 10/11, 64-bit)
+**[⬇ ScreenRecorderDTL-0.7.0.msi](https://github.com/dtl-kz/screen-recorder-dtl/releases/download/v0.7.0/ScreenRecorderDTL-0.7.0.msi)** (110 MB, Windows 10/11, 64-bit)
 
 Get the latest version from [Releases](https://github.com/dtl-kz/screen-recorder-dtl/releases).
 
@@ -31,7 +31,7 @@ Official website: https://dtl.kz/screenrecorderdtl.html
 - **Privacy masking.** Hide areas of the screen that shouldn't be recorded, such as personal data.
 - **Screen lock.** Recording is not interrupted when the computer is locked and someone signs in to Windows again. A black "STREAM IS OFFLINE" frame may appear for 1–3 seconds at that moment. Optionally, a "Screen locked" caption and the PC name are shown instead of the lock screen.
 - **Audio** from the computer or a microphone, optional.
-- **Saves NVR storage.** While the picture is static, a 2560×1440 monitor takes about 3 GB per day. A second, lightweight stream is available for grid view.
+- **Saves NVR storage.** While the picture is static, a 2560×1440 monitor takes about 3 GB per day. A second, lightweight stream is available for grid view; the size and quality of each stream are set separately.
 - **Light on the computer.** Encodes video on the graphics card, or on the CPU if there isn't one.
 - **Tray icon** shows the status and warns you if the picture is lost or the NVR stops pulling video.
 - **Easy installation.** One installer, nothing else to install. Settings window in Russian, Kazakh and English.
